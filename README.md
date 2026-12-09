@@ -1,6 +1,4 @@
-import pypandoc
-
-readme = r'''# Tafsir_AI
+Tafsir_AI
 ### A Local Arabic Book-Grounded Question Answering System
 
 Tafsir_AI is a locally powered Retrieval-Augmented Generation (RAG) application designed to answer Arabic questions using information retrieved from Islamic books.
