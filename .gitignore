@@ -1,0 +1,45 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+.cursor/
+
+# Original books and generated data
+data/books/
+data/ocr_results/
+data/processed/
+data/chroma_db_tafsir/
+data/chroma_db/
+
+# Cache and temporary files
+*.tmp
+*.log
+.pytest_cache/
+.mypy_cache/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Chroma databases
+data/chroma_db/
+data/chroma_db_tafsir/
+
+# Generated data
+data/books/
+data/ocr_results/
+data/processed/
